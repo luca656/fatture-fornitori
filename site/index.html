@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leggi Fattura · apri e leggi fatture elettroniche XML e P7M, gratis</title>
+<meta name="description" content="Apri e leggi fatture elettroniche XML e P7M nel browser, senza caricarle su internet. Stampa o salva in PDF, esporta in Excel, apri anche archivi ZIP con molte fatture. Gratis e senza registrazione.">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Leggi Fattura · apri e leggi fatture elettroniche XML e P7M">
+<meta property="og:description" content="Apri fatture XML, P7M e archivi ZIP direttamente nel browser: i file restano sul tuo dispositivo. Stampa in PDF ed esporta in Excel.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<link rel="icon" href="assets/icona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/stile.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Leggi Fattura","applicationCategory":"BusinessApplication","operatingSystem":"Qualsiasi browser moderno","inLanguage":"it","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Visualizzatore gratuito di fatture elettroniche italiane XML e P7M. I file vengono letti nel browser e non sono caricati su internet."}</script>
+</head>
+<body>
+<header class="testata">
+  <div class="contenitore testata-riga">
+    <a class="marchio" href="./">
+      <span class="marchio-nome">Leggi Fattura</span>
+      <span class="marchio-sigla">XML · P7M · ZIP</span>
+    </a>
+    <nav class="navigazione" aria-label="Sezioni della pagina">
+      <a href="#domande">Domande frequenti</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenuto">
+  <section class="apertura" aria-labelledby="titolo-pagina">
+    <div class="contenitore apertura-griglia">
+      <div>
+        <h1 id="titolo-pagina">Apri la fattura elettronica e leggila come un documento</h1>
+        <p class="sommario">Fornitore, righe, IVA e scadenze in chiaro, da stampare o portare in Excel. Funziona con file XML, P7M firmati e archivi ZIP con molte fatture. I file restano sul tuo dispositivo: non vengono caricati su internet.</p>
+      </div>
+      <div class="zona" id="zona">
+        <input type="file" id="file" class="solo-lettori" multiple>
+        <p class="zona-titolo zona-trascina">Trascina qui i file</p>
+        <p class="zona-oppure zona-trascina">oppure</p>
+        <label for="file" class="pulsante pulsante-primario" id="scegli" tabindex="0" role="button">Scegli i file</label>
+        <p class="zona-nota">Fatture <b>.xml</b>, firmate <b>.p7m</b> e archivi <b>.zip</b>, anche più file insieme</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-label="Documenti aperti">
+    <div class="contenitore area-griglia">
+      <p class="stato" id="stato" role="status" aria-live="polite"></p>
+      <p class="nota" id="nota-esempio" hidden>Questa è una <b>fattura di esempio</b> con dati inventati. Apri un tuo file per vederlo al suo posto.</p>
+      <p class="nota" id="nota-anteprima" hidden>Anteprima privata: qui stampa e download sono disattivati e funzioneranno sul sito pubblicato. «Copia righe» funziona anche qui.</p>
+      <div id="elenco" hidden></div>
+      <div class="comandi" id="comandi" hidden>
+        <button type="button" class="pulsante" id="cmd-stampa">Stampa o salva PDF</button>
+        <button type="button" class="pulsante" id="cmd-excel">Scarica Excel</button>
+        <button type="button" class="pulsante" id="cmd-copia">Copia righe</button>
+        <button type="button" class="pulsante" id="cmd-xml" hidden>Scarica XML</button>
+        <button type="button" class="pulsante pulsante-discreto" id="cmd-chiudi" hidden>Chiudi tutto</button>
+      </div>
+      <div class="copia-manuale" id="copia-manuale" hidden>
+        <p>La copia automatica non è riuscita: seleziona il testo qui sotto e copialo.</p>
+        <textarea id="copia-testo" rows="6" readonly aria-label="Righe da copiare"></textarea>
+      </div>
+      <div id="documento"></div>
+    </div>
+  </section>
+
+  <section class="domande" id="domande" aria-labelledby="titolo-domande">
+    <div class="contenitore stretto">
+      <h2 id="titolo-domande">Domande frequenti</h2>
+      <details>
+        <summary>I miei file vengono caricati su internet?</summary>
+        <p>No. La pagina legge i file direttamente nel browser del tuo computer o telefono e non li invia a nessun server. Puoi verificarlo: apri la pagina, stacca la connessione a internet e poi apri una fattura. Funziona lo stesso.</p>
+      </details>
+      <details>
+        <summary>Cos'è un file P7M e come si apre?</summary>
+        <p>È un file firmato digitalmente: contiene il documento originale, per esempio la fattura XML o un PDF, chiuso in una busta insieme alla firma. Leggi Fattura apre la busta e mostra il contenuto. Se dentro c'è un PDF o un altro documento, puoi scaricarlo. Lo strumento mostra chi ha firmato e quando, ma non verifica la validità della firma.</p>
+      </details>
+      <details>
+        <summary>Il PDF che salvo da qui ha valore fiscale?</summary>
+        <p>No, è una copia di cortesia: comoda da leggere, stampare o archiviare. Il documento valido ai fini fiscali resta il file XML trasmesso attraverso il Sistema di Interscambio (SdI).</p>
+      </details>
+      <details>
+        <summary>Quali fatture si possono aprire?</summary>
+        <p>Le fatture elettroniche italiane in formato FatturaPA: tra privati (FPR12), verso la pubblica amministrazione (FPA12) e semplificate (FSM10), anche con più documenti nello stesso file. Si aprono anche gli archivi ZIP con molte fatture e le ricevute del Sistema di Interscambio, come quelle di consegna e di scarto.</p>
+      </details>
+      <details>
+        <summary>Cosa c'è nel file Excel?</summary>
+        <p>Tre fogli: l'elenco delle fatture aperte con totali e scadenze, tutte le righe con codici articolo, quantità e prezzi, e le scadenze di pagamento con IBAN. Importi e date sono numeri e date veri, pronti per somme e filtri. Con «Copia righe» puoi invece incollare le righe direttamente in un foglio di calcolo.</p>
+      </details>
+      <details>
+        <summary>Cosa significano codici come TD01, RF19 o MP05?</summary>
+        <p>Sono i codici previsti dalle specifiche tecniche della fattura elettronica. TD indica il tipo di documento (TD01 è la fattura, TD04 la nota di credito), RF il regime fiscale del fornitore (RF19 è il forfettario), MP il modo di pagamento (MP05 è il bonifico), N la natura dell'operazione quando l'IVA non si applica. Leggi Fattura scrive accanto a ogni codice il suo significato.</p>
+      </details>
+      <details>
+        <summary>È uno strumento dell'Agenzia delle Entrate?</summary>
+        <p>No. Leggi Fattura è uno strumento indipendente e gratuito, non collegato all'Agenzia delle Entrate né ad altri enti pubblici.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy" aria-labelledby="titolo-privacy">
+    <div class="contenitore stretto">
+      <h2 id="titolo-privacy">Privacy</h2>
+      <p>Leggi Fattura non usa cookie, non raccoglie dati personali e non contiene pubblicità né strumenti di tracciamento. I file che apri vengono letti dal browser sul tuo dispositivo e non vengono inviati a nessun server: quando chiudi la pagina spariscono. Come ogni sito, il servizio che ospita queste pagine può registrare per motivi di sicurezza alcuni dati tecnici delle visite, come l'indirizzo IP.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="piede">
+  <div class="contenitore piede-riga">
+    <p>Leggi Fattura è uno strumento gratuito e indipendente, non collegato all'Agenzia delle Entrate né al Sistema di Interscambio.</p>
+    <p>Caratteri tipografici IBM Plex, con licenza SIL Open Font License.</p>
+  </div>
+</footer>
+
+<script src="assets/esempio.js"></script>
+<script src="assets/fattura.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

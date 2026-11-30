@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:FatturaElettronicaSemplificata versione="FSM10" xmlns:p="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fatture/v1.0">
+  <FatturaElettronicaHeader>
+    <DatiTrasmissione>
+      <IdTrasmittente>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>22233344455</IdCodice>
+      </IdTrasmittente>
+      <ProgressivoInvio>58</ProgressivoInvio>
+      <FormatoTrasmissione>FSM10</FormatoTrasmissione>
+      <CodiceDestinatario>0000000</CodiceDestinatario>
+    </DatiTrasmissione>
+    <CedentePrestatore>
+      <IdFiscaleIVA>
+        <IdPaese>IT</IdPaese>
+        <IdCodice>22233344455</IdCodice>
+      </IdFiscaleIVA>
+      <Denominazione>Trattoria Esempio S.a.s.</Denominazione>
+      <Sede>
+        <Indirizzo>Corso della Prova</Indirizzo>
+        <NumeroCivico>21</NumeroCivico>
+        <CAP>50100</CAP>
+        <Comune>Firenze</Comune>
+        <Provincia>FI</Provincia>
+        <Nazione>IT</Nazione>
+      </Sede>
+      <RegimeFiscale>RF01</RegimeFiscale>
+    </CedentePrestatore>
+    <CessionarioCommittente>
+      <IdentificativiFiscali>
+        <IdFiscaleIVA>
+          <IdPaese>IT</IdPaese>
+          <IdCodice>09876543210</IdCodice>
+        </IdFiscaleIVA>
+      </IdentificativiFiscali>
+      <AltriDatiIdentificativi>
+        <Denominazione>Officina Dimostrativa S.n.c.</Denominazione>
+        <Sede>
+          <Indirizzo>Viale della Prova 5</Indirizzo>
+          <CAP>10100</CAP>
+          <Comune>Torino</Comune>
+          <Provincia>TO</Provincia>
+          <Nazione>IT</Nazione>
+        </Sede>
+      </AltriDatiIdentificativi>
+    </CessionarioCommittente>
+  </FatturaElettronicaHeader>
+  <FatturaElettronicaBody>
+    <DatiGenerali>
+      <DatiGeneraliDocumento>
+        <TipoDocumento>TD07</TipoDocumento>
+        <Divisa>EUR</Divisa>
+        <Data>2026-11-20</Data>
+        <Numero>58</Numero>
+      </DatiGeneraliDocumento>
+    </DatiGenerali>
+    <DatiBeniServizi>
+      <Descrizione>Pranzo di lavoro, 2 coperti</Descrizione>
+      <Importo>55.00</Importo>
+      <DatiIVA>
+        <Imposta>5.00</Imposta>
+      </DatiIVA>
+    </DatiBeniServizi>
+    <DatiBeniServizi>
+      <Descrizione>Bevande</Descrizione>
+      <Importo>12.20</Importo>
+      <DatiIVA>
+        <Aliquota>22.00</Aliquota>
+      </DatiIVA>
+    </DatiBeniServizi>
+  </FatturaElettronicaBody>
+</p:FatturaElettronicaSemplificata>

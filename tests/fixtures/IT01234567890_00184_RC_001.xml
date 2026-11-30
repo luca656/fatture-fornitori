@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns3:RicevutaConsegna xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fattura/messaggi/v1.0" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" versione="1.0">
+  <IdentificativoSdI>123456789</IdentificativoSdI>
+  <NomeFile>IT01234567890_00184.xml</NomeFile>
+  <Hash>0f1e2d3c4b5a69788796a5b4c3d2e1f00f1e2d3c4b5a69788796a5b4c3d2e1f0</Hash>
+  <DataOraRicezione>2026-11-12T10:15:30.000+01:00</DataOraRicezione>
+  <DataOraConsegna>2026-11-12T10:16:02.000+01:00</DataOraConsegna>
+  <Destinatario>
+    <Codice>ABC1234</Codice>
+    <Descrizione>Officina Dimostrativa S.n.c.</Descrizione>
+  </Destinatario>
+  <MessageId>987654321</MessageId>
+</ns3:RicevutaConsegna>

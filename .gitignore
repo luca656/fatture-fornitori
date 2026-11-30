@@ -1,0 +1,4 @@
+node_modules/
+anteprima/
+__pycache__/
+*.pyc

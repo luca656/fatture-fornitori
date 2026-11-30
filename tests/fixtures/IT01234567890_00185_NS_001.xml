@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns3:RicevutaScarto xmlns:ns3="http://ivaservizi.agenziaentrate.gov.it/docs/xsd/fattura/messaggi/v1.0" versione="1.0">
+  <IdentificativoSdI>123456790</IdentificativoSdI>
+  <NomeFile>IT01234567890_00185.xml</NomeFile>
+  <Hash>a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90</Hash>
+  <DataOraRicezione>2026-11-13T09:02:11.000+01:00</DataOraRicezione>
+  <ListaErrori>
+    <Errore>
+      <Codice>00404</Codice>
+      <Descrizione>Fattura duplicata</Descrizione>
+      <Suggerimento>Verificare che la fattura non sia già stata trasmessa</Suggerimento>
+    </Errore>
+  </ListaErrori>
+  <MessageId>987654399</MessageId>
+</ns3:RicevutaScarto>
